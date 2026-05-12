@@ -1,0 +1,22 @@
+{
+	"id": "auto-caption",
+	"name": "Auto Caption",
+	"shortname": "autocaption",
+	"description": "Auto Titles API - Manage acters, templates, and pipeline configuration",
+	"version": "1.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/TheMerret/companion-module-auto-caption.git",
+	"bugs": "https://github.com/TheMerret/companion-module-auto-caption/issues",
+	"maintainers": [],
+	"legacyIds": [],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../dist/index.js",
+		"permissions": { "filesystem": true }
+	},
+	"manufacturer": "Generic",
+	"products": ["Auto Titles"],
+	"keywords": ["Auto Titles", "Caption", "Recognition"]
+}
